@@ -4,12 +4,9 @@
 }
 @font-face {
     font-family: HIbiny;
-    src: url(/font/HIbiny\ Regular.ttf);
+    src: url(/font/fibre-font-extended.otf);
 }
-@font-face {
-    font-family: IgraSans;
-    src: url(/font/IgraSans.otf);
-}
+
 .aboutMe_blockAndImg{
     display: flex;
     justify-content: center;
