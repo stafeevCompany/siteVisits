@@ -1,31 +1,72 @@
+@font-face {
+    font-family: Jolly;
+    src: url(/font/06.\ Jolly\ Lodger\ Cyrillic.otf);
+}
+@font-face {
+    font-family: HIbiny;
+    src: url(/font/HIbiny\ Regular.ttf);
+}
+@font-face {
+    font-family: IgraSans;
+    src: url(/font/IgraSans.otf);
+}
+
 .skils_block{
     filter: drop-shadow(5px 2px 5px rgba(0, 0, 0, 0.752));
     margin: 10px 10px 70px 10px;
     background-color: #191919;
     border-radius: 30px;
+    min-height: auto;
 
 }
 
 .skils_block h1{
+    font-family: IgraSans;
+    letter-spacing: 2px;
     color: whitesmoke;
-    font-size: 6vw;
+    font-size: 4vw;
     text-align: center;
     margin: 10px;
 }
 .skils_block h2{
+    font-family: IgraSans;
+    letter-spacing: 2px;
     color: whitesmoke;
     margin: 10px;
-    font-size: 3vw;
+    font-size: 2vw;
 }
-marquee{
+.skils{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+.skil{
+    text-decoration: none;
+    margin-right: 20px;
+    display: flex;
     margin-top: 10px;
-    margin-bottom: 10px;
-
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 250px;
+    height: 60px;
+    background-color: rgb(29, 29, 29);
+    border-radius: 10px;
+    filter: drop-shadow( 0 0 10px #000);
 }
-marquee img{
-    margin-left: 10px;
-    margin-right: 10px;
-    width: 10vw;
-    height: 10vw;
-    
+.skil:hover{
+    transform: scale(1.1);
+}
+.skil img{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+}
+.skil h6{
+    font-family: HIbiny;
+    letter-spacing: 1px;
+    color: white;
+    font-size: 20px
 }

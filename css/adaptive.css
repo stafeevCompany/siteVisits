@@ -4,21 +4,31 @@
     max-width: 100%;
   }
   .fio{
-    font-size: 10vw;
+    font-size: 15vw;
+    letter-spacing: 2px;
   }
   .main_block{
+    background-size: auto;
+    background-position:top;
     min-height: 57vh;
 }
 .avatar_img{
     width: 50vw;
     height: 50vw;
 }
+.social_block{
+    flex-direction: column;
+}
+.social{
+    width: 100%;
+    margin-top: 10px
+}
 .aboutMe_blockAndImg{
     flex-wrap: wrap;
     margin: 20px 0 10px 0;
 }
 .aboutMe_block{
-   
+    margin: 0;
     width: 94vw;
     min-height: 30vh;
     margin-bottom: 20px;
@@ -35,13 +45,9 @@
 .imgAboutMe_block img{
     margin: 10px;
     width: 94vw;
-    height: 40vh;
+    height: 35vh;
 }
-  marquee img{
-    min-width: 50px;
-    width: 50px;
-    height: 50px;
-  }
+
 
   .menu_block{
     width: 100vw;
@@ -55,35 +61,14 @@
 .skils_block h2{
     font-size: 6vw;
 }
-.social{
-    width: 10vw;
-    height: 10vw;
+.skil{
+    width: 100%;
+    margin-right: 0;
 }
 .menu_block div a img{
     height: 9vw;
     width: 9vw;
 
-}
-#tg{
-    right: 10vw; top: 20vh;
-}
-#yt{
-    right: 20vw; top: 50vh; 
-}
-#bost{
-    right: 70vw; top: 30vh; 
-}
-#inst{
-   left: 60vw; top: 30vh; 
-}
-#git{
-    left: 20vw; top: 50vh;
-}
-#rutube{
-   left: 10vw; top: 5vh;
-}
-#vk{
-    right: 20px; top: 5vh; 
 }
 
 }

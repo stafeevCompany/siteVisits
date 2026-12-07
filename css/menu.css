@@ -1,18 +1,23 @@
 .menu_block{
+    backdrop-filter: blur(1000px);
     z-index: 100;
     align-items: center;
     justify-content: center;
     position: fixed;
     border-radius:60px 60px 0 0 ;
+    background-color: rgba(0, 0, 0, 0.53);
     display: flex;
     justify-self: center;
     align-self: flex-end;
     width: 500px;
     height: 60px;
-    background-color: #07100B;
+   
 }
 .menu_block div a{
     margin: 0 10px;
+}
+.menu_block div a img:hover{
+    transform: scale(1.1);
 }
 .menu_block div a img{
     height: 50px;
