@@ -1,10 +1,10 @@
 @font-face {
     font-family: Jolly;
-    src: url(/font/06.\ Jolly\ Lodger\ Cyrillic.otf);
+    src: url(/font/06.\ Jolly\ Lodger\ Cyrillic.otf) format('otf');
 }
 @font-face {
     font-family: HIbiny;
-    src: url(/font/fibre-font-extended.otf);
+    src: url(/font/fibre-font-extended.otf) format('otf');
 }
 *{
     border: 0;

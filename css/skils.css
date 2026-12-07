@@ -1,13 +1,11 @@
 @font-face {
     font-family: Jolly;
-    src: url(/font/06.\ Jolly\ Lodger\ Cyrillic.otf);
-    
+    src: url(/font/06.\ Jolly\ Lodger\ Cyrillic.otf) format('otf');
 }
 @font-face {
     font-family: HIbiny;
-    src: url(/font/fibre-font-extended.otf);
+    src: url(/font/fibre-font-extended.otf) format('otf');
 }
-
 .skils_block{
     filter: drop-shadow(5px 2px 5px rgba(0, 0, 0, 0.752));
     margin: 10px 10px 70px 10px;
