@@ -4,11 +4,7 @@
 }
 @font-face {
     font-family: HIbiny;
-    src: url(/font/HIbiny\ Regular.ttf);
-}
-@font-face {
-    font-family: IgraSans;
-    src: url(/font/IgraSans.otf);
+    src: url(/font/fibre-font-extended.otf);
 }
 
 .skils_block{
@@ -21,7 +17,7 @@
 }
 
 .skils_block h1{
-    font-family: IgraSans;
+    font-family: HIbiny;
     letter-spacing: 2px;
     color: whitesmoke;
     font-size: 4vw;
